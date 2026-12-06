@@ -1,23 +1,35 @@
-# Capri — głowa
+# Capri Head Pet
 
-Nieoficjalny, fanowski animowany pet inspirowany Capri z *Cyberpunk: Edgerunners 2*. Wersja przedstawia samą głowę, z różową fryzurą, cybernetycznymi oczami i efektem glitch podczas przemieszczania.
+An unofficial animated head-only pet inspired by Capri from *Cyberpunk: Edgerunners 2*. The sprite features pink hair, cybernetic eyes, and a glitch effect while moving.
 
-![Capri — ruch](previews/running-right.gif)
+![Capri running to the right](previews/running-right.gif)
+![Capri looking in different directions](previews/look-loop.gif)
 
-![Capri — kierunki spojrzenia](previews/look-loop.gif)
+## Download and use
 
-## Zawartość
+Download [capri-head.png](assets/capri-head.png) and use it in a project that supports the ChatGPT Pets v2 sprite-sheet format. The image has a transparent background and contains nine animation states and 16 gaze directions.
 
-- `assets/capri-head.png` — przezroczysty arkusz animacji ChatGPT Pets v2, 1536 × 2288 px, 8 kolumn × 11 wierszy, klatki 192 × 208 px.
-- `previews/` — podglądy GIF stanów, ruchu oczu oraz film MP4.
-- `qa/` — podgląd klatek i wyniki kontroli kierunków spojrzenia.
+| Sprite sheet | Value |
+| --- | --- |
+| Image size | 1536 × 2288 px |
+| Grid | 8 columns × 11 rows |
+| Frame size | 192 × 208 px |
+| Format | PNG with transparency |
 
-Arkusz zawiera dziewięć stanów animacji oraz 16 kierunków spojrzenia. Kontrola techniczna ChatGPT Pets zakończyła się wynikiem `valid: true`. Cztery kierunki główne potwierdziła niezależna kontrola; część kierunków pośrednich jest subtelna.
+This repository contains artwork and previews, not a standalone application or an installer. It does not include a `pet.json` manifest or a verified installation for Codex Desktop.
 
-## Użycie
+## Previews
 
-Ta wersja została dodana do kolekcji ChatGPT Pets jako „Capri — głowa”. Pobierz plik z folderu `assets`, aby zachować lub wykorzystać arkusz we własnym projekcie obsługującym ten format. To **nie jest gotowy pakiet instalacyjny Codex Desktop**: nie zawiera natywnego manifestu `pet.json` ani zweryfikowanej instalacji dla Codexa.
+- [All animation states](previews/all-states.gif) · [MP4 version](previews/all-states.mp4)
+- [Idle](previews/idle.gif) · [Jumping](previews/jumping.gif) · [Waving](previews/waving.gif)
+- [Running left](previews/running-left.gif) · [Running right](previews/running-right.gif)
+- [Gaze directions](previews/look-loop.gif)
+- [All preview files](previews/)
 
-## Informacje o projekcie
+## Quality checks
 
-Grafikę wygenerowano z pomocą narzędzi OpenAI, na podstawie materiałów referencyjnych postaci. To projekt fanowski, niezwiązany oficjalnie z właścicielami praw do postaci ani serii. Nazwy i prawa do *Cyberpunk: Edgerunners* należą do ich właściwych właścicieli; repozytorium nie udziela licencji do tych praw.
+The original ChatGPT Pets technical check reported `valid: true`. An independent review confirmed the four cardinal gaze directions. Some intermediate vertical directions were ambiguous and require review; see the [review results](qa/blind-validated.json) and [direction grid](qa/direction-grid.png). The original technical validation report is not included in this repository.
+
+## Attribution
+
+This fan artwork was generated with OpenAI tools using character reference material. It is an unofficial project and is not affiliated with the owners of the character or series. *Cyberpunk: Edgerunners* and related rights belong to their respective owners; this repository does not grant rights to those properties.
